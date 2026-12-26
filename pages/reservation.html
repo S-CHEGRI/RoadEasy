@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadEasy | Réservation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar" aria-label="Navigation principale">
+            <a href="../index.html" class="logo">Road<span>Easy</span></a>
+
+            <button type="button" class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="voitures.html">Nos voitures</a></li>
+                <li><a href="reservation.html" class="active">Réservation</a></li>
+                <li><a href="apropos.html">Pourquoi nous ?</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <section class="page-header">
+            <h1>Réserver votre véhicule</h1>
+            <p>Remplissez le formulaire ci-dessous : le prix total se calcule automatiquement (réduction de 10 % dès 7 jours).</p>
+        </section>
+
+        <section class="reservation-section">
+            <div class="reservation-container">
+
+                <!-- FORMULAIRE DE RÉSERVATION (C2) -->
+                <div class="form-card">
+                    <form id="reservation-form" novalidate>
+                        <fieldset class="fieldset-group">
+                            <legend>1. Informations personnelles</legend>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-nom">Nom</label>
+                                    <input type="text" id="res-nom" name="nom" placeholder="Votre nom" required>
+                                    <span class="error-msg" id="err-nom"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-prenom">Prénom</label>
+                                    <input type="text" id="res-prenom" name="prenom" placeholder="Votre prénom" required>
+                                    <span class="error-msg" id="err-prenom"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-tel">Téléphone</label>
+                                    <input type="tel" id="res-tel" name="telephone" placeholder="06 12 34 56 78" required>
+                                    <span class="error-msg" id="err-tel"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-email">E-mail</label>
+                                    <input type="email" id="res-email" name="email" placeholder="exemple@email.com" required>
+                                    <span class="error-msg" id="err-email"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="res-age">Âge du conducteur (minimum 21 ans)</label>
+                                <input type="number" id="res-age" name="age" min="21" max="85" placeholder="25" required>
+                                <span class="error-msg" id="err-age"></span>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="fieldset-group">
+                            <legend>2. Véhicule, lieu et dates</legend>
+
+                            <div class="form-group">
+                                <label for="res-voiture">Voiture</label>
+                                <select id="res-voiture" name="voiture" required>
+                                    <option value="">-- Choisissez une voiture --</option>
+                                    <option value="Dacia Sandero" data-prix="220">Dacia Sandero (220 DH / jour)</option>
+                                    <option value="Renault Clio 5" data-prix="250">Renault Clio 5 (250 DH / jour)</option>
+                                    <option value="Peugeot 208 GT" data-prix="290">Peugeot 208 GT (290 DH / jour)</option>
+                                    <option value="Seat Leon Style" data-prix="420">Seat Leon Style (420 DH / jour)</option>
+                                    <option value="Cupra Formentor" data-prix="480">Cupra Formentor (480 DH / jour)</option>
+                                    <option value="Dacia Duster" data-prix="450">Dacia Duster (450 DH / jour)</option>
+                                    <option value="Volkswagen Tiguan" data-prix="650">Volkswagen Tiguan (650 DH / jour)</option>
+                                    <option value="Mercedes Vito Tourer" data-prix="700">Mercedes Vito Tourer (700 DH / jour)</option>
+                                    <option value="Audi A5 Coupé" data-prix="950">Audi A5 Coupé (950 DH / jour)</option>
+                                </select>
+                                <span class="error-msg" id="err-voiture"></span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-lieu">Lieu de prise en charge</label>
+                                    <select id="res-lieu" name="lieu" required>
+                                        <option value="Casablanca">Casablanca - Centre</option>
+                                        <option value="Rabat">Rabat - Gare Agdal</option>
+                                        <option value="Marrakech">Marrakech - Ménara</option>
+                                        <option value="Tanger">Tanger - Ville</option>
+                                        <option value="Agadir">Agadir - Aéroport</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-heure">Heure de prise en charge</label>
+                                    <input type="time" id="res-heure" name="heure" value="09:00" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-debut">Date de début</label>
+                                    <input type="date" id="res-debut" name="date_debut" required>
+                                    <span class="error-msg" id="err-debut"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-fin">Date de fin</label>
+                                    <input type="date" id="res-fin" name="date_fin" required>
+                                    <span class="error-msg" id="err-fin"></span>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="fieldset-group">
+                            <legend>3. Options supplémentaires</legend>
+                            <div class="options-checks">
+                                <label class="check-label">
+                                    <input type="checkbox" id="opt-gps" value="50">
+                                    GPS (+50 DH / jour)
+                                </label>
+                                <label class="check-label">
+                                    <input type="checkbox" id="opt-bebe" value="40">
+                                    Siège bébé (+40 DH / jour)
+                                </label>
+                                <label class="check-label">
+                                    <input type="checkbox" id="opt-assurance" value="80">
+                                    Assurance tous risques (+80 DH / jour)
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <button type="submit" class="btn btn-full">Confirmer la réservation</button>
+                    </form>
+
+                    <!-- MESSAGE DE CONFIRMATION -->
+                    <div id="confirmation-box" class="confirmation-box" hidden>
+                        <h2><i class="fa-solid fa-circle-check"></i> Réservation confirmée !</h2>
+                        <p id="confirmation-texte"></p>
+                    </div>
+                </div>
+
+                <!-- RÉCAPITULATIF & CALCUL DES PRIX EN DIRECT (C10) -->
+                <aside class="recap-card">
+                    <h2>Calcul du prix</h2>
+                    <ul class="recap-list">
+                        <li><span>Voiture :</span> <strong id="recap-voiture">Aucune</strong></li>
+                        <li><span>Nombre de jours :</span> <strong id="recap-jours">0 jour</strong></li>
+                        <li><span>Prix voiture :</span> <strong id="recap-sous-total">0.00 DH</strong></li>
+                        <li><span>Options :</span> <strong id="recap-options">0.00 DH</strong></li>
+                        <li class="recap-remise"><span>Réduction (-10 % dès 7 j) :</span> <strong id="recap-remise">0.00 DH</strong></li>
+                    </ul>
+
+                    <div class="recap-total">
+                        <span>Total à payer :</span>
+                        <strong id="recap-total">0.00 DH</strong>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>RoadEasy</h2>
+                <p>Louez la voiture parfaite pour vos trajets.</p>
+            </div>
+            <div>
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="voitures.html">Nos voitures</a></li>
+                    <li><a href="reservation.html">Réservation</a></li>
+                    <li><a href="apropos.html">Pourquoi nous ?</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Tél : +212 5 22 45 67 89</p>
+                <p>Email : contact@roadeasy.ma</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 RoadEasy - Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/js.js"></script>
+
+</body>
+</html>

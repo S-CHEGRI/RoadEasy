@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadEasy | Pourquoi nous ?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar" aria-label="Navigation principale">
+            <a href="../index.html" class="logo">Road<span>Easy</span></a>
+
+            <button type="button" class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="voitures.html">Nos voitures</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="apropos.html" class="active">Pourquoi nous ?</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <section class="page-header">
+            <h1>Pourquoi choisir RoadEasy ?</h1>
+            <p>Découvrez notre histoire, nos engagements qualité et les réponses aux questions fréquentes.</p>
+        </section>
+
+        <!-- HISTOIRE DE L'AGENCE -->
+        <section class="apropos-section">
+            <div class="apropos-container">
+                <article class="info-card">
+                    <h2>Notre histoire</h2>
+                    <p>
+                        Fondée en 2019 à Casablanca, RoadEasy a pour mission de rendre la location de voitures
+                        simple, rapide et accessible à tous : voyageurs, touristes et professionnels.
+                    </p>
+                    <p>
+                        Avec plus de 60 véhicules récents répartis dans 5 villes du Maroc (Casablanca, Rabat,
+                        Marrakech, Tanger et Agadir), nous garantissons une flotte contrôlée avant chaque départ.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <h2>Nos engagements</h2>
+                    <ul class="politique-list">
+                        <li><i class="fa-solid fa-check"></i> Des prix transparents en Dirhams (DH), sans frais cachés.</li>
+                        <li><i class="fa-solid fa-check"></i> Une assurance de base et une assistance 24h/24 incluses.</li>
+                        <li><i class="fa-solid fa-check"></i> Une réduction de 10 % appliquée dès 7 jours de location.</li>
+                        <li><i class="fa-solid fa-check"></i> Des véhicules propres, récents et régulièrement révisés.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ HTML NATIF (<details> / <summary>, SANS JAVASCRIPT) -->
+        <section class="faq-section">
+            <h2>Foire aux questions (FAQ)</h2>
+
+            <div class="faq-container">
+                <details class="faq-item" open>
+                    <summary class="faq-question">Quel est l'âge minimum pour louer une voiture ?</summary>
+                    <div class="faq-answer open">
+                        <p>Le conducteur doit être âgé d'au moins 21 ans et disposer d'un permis de conduire valide depuis 2 ans minimum.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">Comment fonctionne la réduction de 10 % ?</summary>
+                    <div class="faq-answer open">
+                        <p>Pour toute location d'une durée supérieure ou égale à 7 jours, une remise de 10 % est accordée sur le tarif journalier.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">Quels papiers faut-il apporter en agence ?</summary>
+                    <div class="faq-answer open">
+                        <p>Vous devez présenter votre carte d'identité nationale (ou passeport), votre permis de conduire original et une carte bancaire pour la caution.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">Puis-je annuler ma réservation ?</summary>
+                    <div class="faq-answer open">
+                        <p>Oui, l'annulation est gratuite jusqu'à 24 heures avant la date et l'heure prévues de prise en charge.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>RoadEasy</h2>
+                <p>Louez la voiture parfaite pour vos trajets.</p>
+            </div>
+            <div>
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="voitures.html">Nos voitures</a></li>
+                    <li><a href="reservation.html">Réservation</a></li>
+                    <li><a href="apropos.html">Pourquoi nous ?</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Tél : +212 5 22 45 67 89</p>
+                <p>Email : contact@roadeasy.ma</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 RoadEasy - Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/js.js"></script>
+
+</body>
+</html>

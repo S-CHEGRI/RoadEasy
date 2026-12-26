@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadEasy | Location de voitures</title>
+    <!-- Polices Google Fonts (Montserrat & Roboto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Feuille de style externe -->
+    <link rel="stylesheet" href="../RoadEasy/css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar" aria-label="Navigation principale">
+            <a href="index.html" class="logo">Road<span>Easy</span></a>
+
+            <button type="button" class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="pages/voitures.html">Nos voitures</a></li>
+                <li><a href="pages/reservation.html">Réservation</a></li>
+                <li><a href="pages/apropos.html">Pourquoi nous ?</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+
+        <!-- SECTION ACCUEIL (HERO) -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Louez la voiture parfaite pour vos trajets.</h1>
+                <p>
+                    Découvrez notre large gamme de véhicules récents au Maroc
+                    et profitez d'une location simple, rapide et économique.
+                </p>
+                <a href="pages/voitures.html" class="btn">
+                    Découvrir nos voitures
+                </a>
+            </div>
+        </section>
+
+        <!-- FORMULAIRE DE RECHERCHE SUPERPOSÉ À LA BANNIÈRE -->
+        <section class="search-section">
+            <h2>Rechercher une voiture</h2>
+
+            <form id="home-search-form" action="pages/voitures.html" method="get">
+                <div class="form-group">
+                    <label for="ville">Ville de départ</label>
+                    <select id="ville" name="ville">
+                        <option value="casablanca">Casablanca</option>
+                        <option value="rabat">Rabat</option>
+                        <option value="marrakech">Marrakech</option>
+                        <option value="tanger">Tanger</option>
+                        <option value="agadir">Agadir</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date-debut">Date de début</label>
+                    <input type="date" id="date-debut" name="date_debut" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date-fin">Date de fin</label>
+                    <input type="date" id="date-fin" name="date_fin" required>
+                </div>
+
+                <button type="submit" class="btn">
+                    <i class="fa-solid fa-magnifying-glass"></i> Rechercher
+                </button>
+            </form>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="categories">
+            <h2>Nos catégories</h2>
+
+            <div class="category-container">
+                <a href="pages/voitures.html?categorie=citadine" class="category">
+                    <i class="fa-solid fa-car category-icon"></i>
+                    <h3>Citadines</h3>
+                    <p>Idéales pour la ville.</p>
+                </a>
+
+                <a href="pages/voitures.html?categorie=suv" class="category">
+                    <i class="fa-solid fa-truck-pickup category-icon"></i>
+                    <h3>SUV</h3>
+                    <p>Confort et espace.</p>
+                </a>
+
+                <a href="pages/voitures.html?categorie=berline" class="category">
+                    <i class="fa-solid fa-car-rear category-icon"></i>
+                    <h3>Berlines</h3>
+                    <p>Élégance et confort.</p>
+                </a>
+
+                <a href="pages/voitures.html?categorie=van" class="category">
+                    <i class="fa-solid fa-van-shuttle category-icon"></i>
+                    <h3>Vans</h3>
+                    <p>Pour les voyages en groupe.</p>
+                </a>
+
+                <a href="pages/voitures.html?categorie=sportive" class="category">
+                    <i class="fa-solid fa-gauge-high category-icon"></i>
+                    <h3>Sportives</h3>
+                    <p>Pour une expérience différente.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- VOITURES POPULAIRES -->
+        <section class="cars">
+            <h2>Nos voitures à la une</h2>
+
+            <div class="car-container">
+                <article class="car-card">
+                    <img src="../RoadEasy/images/dacia-sandero.webp" alt="Dacia Sandero citadine">
+                    <div class="car-card-body">
+                        <span class="car-badge">Citadine</span>
+                        <h3>Dacia Sandero</h3>
+                        <p class="car-specs">
+                            <span><i class="fa-solid fa-users"></i> 5 places</span>
+                            <span><i class="fa-solid fa-gears"></i> Manuelle</span>
+                            <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                        </p>
+                        <p class="car-price">220 DH / jour</p>
+                        <a href="pages/voiture.html?id=1" class="btn">Voir détails</a>
+                    </div>
+                </article>
+
+                <article class="car-card">
+                    <img src="../RoadEasy/images/duster.jpeg" alt="Dacia Duster SUV">
+                    <div class="car-card-body">
+                        <span class="car-badge">SUV</span>
+                        <h3>Dacia Duster</h3>
+                        <p class="car-specs">
+                            <span><i class="fa-solid fa-users"></i> 5 places</span>
+                            <span><i class="fa-solid fa-gears"></i> Manuelle</span>
+                            <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                        </p>
+                        <p class="car-price">450 DH / jour</p>
+                        <a href="pages/voiture.html?id=6" class="btn">Voir détails</a>
+                    </div>
+                </article>
+
+                <article class="car-card">
+                    <img src="../RoadEasy/images/suzuki.jpeg" alt="seat Leon style">
+                    <div class="car-card-body">
+                        <span class="car-badge">Berline</span>
+                        <h3>Seat Leon Style</h3>
+                        <p class="car-specs">
+                            <span><i class="fa-solid fa-users"></i> 5 places</span>
+                            <span><i class="fa-solid fa-gears"></i> Automatique</span>
+                            <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                        </p>
+                        <p class="car-price">420 DH / jour</p>
+                        <a href="pages/voiture.html?id=4" class="btn">Voir détails</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- AVANTAGES -->
+        <section class="advantages">
+            <h2>Pourquoi choisir RoadEasy ?</h2>
+
+            <div class="advantages-container">
+                <article>
+                    <i class="fa-solid fa-shield-halved adv-icon"></i>
+                    <h3>Assurance incluse</h3>
+                    <p>Voyagez en toute tranquillité avec notre protection complète.</p>
+                </article>
+
+                <article>
+                    <i class="fa-solid fa-headset adv-icon"></i>
+                    <h3>Assistance 24h/24</h3>
+                    <p>Une équipe disponible à tout moment partout au Maroc.</p>
+                </article>
+
+                <article>
+                    <i class="fa-solid fa-tags adv-icon"></i>
+                    <h3>Prix compétitifs</h3>
+                    <p>Des tarifs clairs en DH et -10 % dès 7 jours de location.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>RoadEasy</h2>
+                <p>Louez la voiture parfaite pour vos trajets.</p>
+            </div>
+            <div>
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="pages/voitures.html">Nos voitures</a></li>
+                    <li><a href="pages/reservation.html">Réservation</a></li>
+                    <li><a href="pages/apropos.html">Pourquoi nous ?</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Tél : +212 5 22 45 67 89</p>
+                <p>Email : contact@roadeasy.ma</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 RoadEasy - Tous droits réservés.</p>
+    </footer>
+
+    <script src="../RoadEasy/js/js.js"></script>
+ 
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadEasy | Nos voitures</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar" aria-label="Navigation principale">
+            <a href="../index.html" class="logo">Road<span>Easy</span></a>
+
+            <button type="button" class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="voitures.html" class="active">Nos voitures</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="apropos.html">Pourquoi nous ?</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <section class="page-header">
+            <h1>Nos voitures disponibles</h1>
+            <p>Découvrez nos 9 véhicules répartis en 5 catégories et cochez 2 voitures pour les comparer.</p>
+        </section>
+
+        <section class="catalogue-section">
+            <!-- FILTRE CSS PUR (SANS JAVASCRIPT) -->
+            <div class="css-filter-wrap">
+                <input type="radio" name="cat-filter" id="f-toutes" class="filter-radio" checked>
+                <input type="radio" name="cat-filter" id="f-citadine" class="filter-radio">
+                <input type="radio" name="cat-filter" id="f-berline" class="filter-radio">
+                <input type="radio" name="cat-filter" id="f-suv" class="filter-radio">
+                <input type="radio" name="cat-filter" id="f-van" class="filter-radio">
+                <input type="radio" name="cat-filter" id="f-sportive" class="filter-radio">
+
+                <div class="filter-tabs">
+                    <label for="f-toutes" class="filter-tab">Toutes (9)</label>
+                    <label for="f-citadine" class="filter-tab">Citadines (3)</label>
+                    <label for="f-berline" class="filter-tab">Berlines (2)</label>
+                    <label for="f-suv" class="filter-tab">SUV (2)</label>
+                    <label for="f-van" class="filter-tab">Vans (1)</label>
+                    <label for="f-sportive" class="filter-tab">Sportives (1)</label>
+                </div>
+
+                <!-- GRILLE DES 9 VOITURES -->
+                <div class="car-container">
+                    <!-- 1. Dacia Sandero -->
+                    <article class="car-card cat-citadine">
+                        <img src="../images/dacia-sandero.webp" alt="Dacia Sandero">
+                        <div class="car-card-body">
+                            <span class="car-badge">Citadine</span>
+                            <h3>Dacia Sandero</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 5 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Manuelle</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">220 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Dacia Sandero"
+                                    data-categorie="Citadine"
+                                    data-prix="220 DH / jour"
+                                    data-boite="Manuelle"
+                                    data-places="5 places"
+                                    data-carburant="Diesel"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Renault Clio 5 -->
+                    <article class="car-card cat-citadine">
+                        <img src="../images/clio.jpeg" alt="Renault Clio 5">
+                        <div class="car-card-body">
+                            <span class="car-badge">Citadine</span>
+                            <h3>Renault Clio 5</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 5 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Manuelle</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">250 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Renault Clio 5"
+                                    data-categorie="Citadine"
+                                    data-prix="250 DH / jour"
+                                    data-boite="Manuelle"
+                                    data-places="5 places"
+                                    data-carburant="Essence"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Peugeot 208 GT -->
+                    <article class="car-card cat-citadine">
+                        <img src="../images/peujo.jpeg" alt="Peugeot 208 GT">
+                        <div class="car-card-body">
+                            <span class="car-badge">Citadine</span>
+                            <h3>Peugeot 208 GT</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 5 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Automatique</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">290 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Peugeot 208 GT"
+                                    data-categorie="Citadine"
+                                    data-prix="290 DH / jour"
+                                    data-boite="Automatique"
+                                    data-places="5 places"
+                                    data-carburant="Essence"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Seat Leon Style -->
+                    <article class="car-card cat-berline">
+                        <img src="../images/suzuki.jpeg" alt="Seat Leon Style">
+                        <div class="car-card-body">
+                            <span class="car-badge">Berline</span>
+                            <h3>Seat Leon Style</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 5 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Automatique</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">420 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Seat Leon Style"
+                                    data-categorie="Berline"
+                                    data-prix="420 DH / jour"
+                                    data-boite="Automatique"
+                                    data-places="5 places"
+                                    data-carburant="Diesel"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. Cupra Formentor -->
+                    <article class="car-card cat-berline">
+                        <img src="../images/cupra.jpeg" alt="Cupra Formentor">
+                        <div class="car-card-body">
+                            <span class="car-badge">Berline</span>
+                            <h3>Cupra Formentor</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 5 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Automatique</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">480 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Cupra Formentor"
+                                    data-categorie="Berline"
+                                    data-prix="480 DH / jour"
+                                    data-boite="Automatique"
+                                    data-places="5 places"
+                                    data-carburant="Hybride"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. Dacia Duster -->
+                    <article class="car-card cat-suv">
+                        <img src="../images/duster.jpeg" alt="Dacia Duster">
+                        <div class="car-card-body">
+                            <span class="car-badge">SUV</span>
+                            <h3>Dacia Duster</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 5 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Manuelle</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">450 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Dacia Duster"
+                                    data-categorie="SUV"
+                                    data-prix="450 DH / jour"
+                                    data-boite="Manuelle"
+                                    data-places="5 places"
+                                    data-carburant="Diesel"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 7. Volkswagen Tiguan -->
+                    <article class="car-card cat-suv">
+                        <img src="../images/vols.jpeg" alt="Volkswagen Tiguan">
+                        <div class="car-card-body">
+                            <span class="car-badge">SUV</span>
+                            <h3>Volkswagen Tiguan</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 5 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Automatique</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">650 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Volkswagen Tiguan"
+                                    data-categorie="SUV"
+                                    data-prix="650 DH / jour"
+                                    data-boite="Automatique"
+                                    data-places="5 places"
+                                    data-carburant="Hybride"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 8. Mercedes Vito Tourer -->
+                    <article class="car-card cat-van">
+                        <img src="../images/merced.jpeg" alt="Mercedes Vito Tourer">
+                        <div class="car-card-body">
+                            <span class="car-badge">Van</span>
+                            <h3>Mercedes Vito Tourer</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 9 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Automatique</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">700 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Mercedes Vito Tourer"
+                                    data-categorie="Van"
+                                    data-prix="700 DH / jour"
+                                    data-boite="Automatique"
+                                    data-places="9 places"
+                                    data-carburant="Diesel"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 9. Audi A5 Coupé -->
+                    <article class="car-card cat-sportive">
+                        <img src="../images/audi.jpeg" alt="Audi A5 Coupé">
+                        <div class="car-card-body">
+                            <span class="car-badge">Sportive</span>
+                            <h3>Audi A5 Coupé</h3>
+                            <p class="car-specs">
+                                <span><i class="fa-solid fa-users"></i> 4 places</span>
+                                <span><i class="fa-solid fa-gears"></i> Automatique</span>
+                                <span><i class="fa-solid fa-snowflake"></i> Clim</span>
+                            </p>
+                            <p class="car-price">950 DH / jour</p>
+                            <label class="compare-label">
+                                <input type="checkbox" class="compare-checkbox"
+                                    data-nom="Audi A5 Coupé"
+                                    data-categorie="Sportive"
+                                    data-prix="950 DH / jour"
+                                    data-boite="Automatique"
+                                    data-places="4 places"
+                                    data-carburant="Essence"
+                                    data-clim="Oui">
+                                Comparer
+                            </label>
+                            <div class="car-card-actions">
+                                <a href="voiture.html" class="btn btn-secondary">Détails</a>
+                                <a href="reservation.html" class="btn">Réserver</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPARATEUR INTERACTIF DE 2 VOITURES -->
+        <section class="comparateur-section" id="comparateur">
+            <h2>Comparateur de véhicules</h2>
+            <p class="section-subtitle">Cochez 2 voitures ci-dessus pour comparer leurs caractéristiques côte à côte.</p>
+
+            <div class="comparateur-actions">
+                <span id="info-comparateur">0 / 2 voitures sélectionnées</span>
+                <button type="button" id="btn-vider-comparateur" class="btn btn-secondary">Vider la sélection</button>
+            </div>
+
+            <div class="table-container">
+                <table class="tarif-table">
+                    <thead>
+                        <tr>
+                            <th>Caractéristique</th>
+                            <th id="comp-nom-1">Voiture 1</th>
+                            <th id="comp-nom-2">Voiture 2</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Catégorie</td>
+                            <td id="comp-cat-1">-</td>
+                            <td id="comp-cat-2">-</td>
+                        </tr>
+                        <tr>
+                            <td>Prix par jour</td>
+                            <td id="comp-prix-1">-</td>
+                            <td id="comp-prix-2">-</td>
+                        </tr>
+                        <tr>
+                            <td>Boîte de vitesses</td>
+                            <td id="comp-boite-1">-</td>
+                            <td id="comp-boite-2">-</td>
+                        </tr>
+                        <tr>
+                            <td>Places</td>
+                            <td id="comp-places-1">-</td>
+                            <td id="comp-places-2">-</td>
+                        </tr>
+                        <tr>
+                            <td>Carburant</td>
+                            <td id="comp-carburant-1">-</td>
+                            <td id="comp-carburant-2">-</td>
+                        </tr>
+                        <tr>
+                            <td>Climatisation</td>
+                            <td id="comp-clim-1">-</td>
+                            <td id="comp-clim-2">-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>RoadEasy</h2>
+                <p>Louez la voiture parfaite pour vos trajets.</p>
+            </div>
+            <div>
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="voitures.html">Nos voitures</a></li>
+                    <li><a href="reservation.html">Réservation</a></li>
+                    <li><a href="apropos.html">Pourquoi nous ?</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Tél : +212 5 22 45 67 89</p>
+                <p>Email : contact@roadeasy.ma</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 RoadEasy - Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/js.js"></script>
+
+</body>
+</html>
